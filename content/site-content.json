@@ -3,9 +3,11 @@
     "name": "H.E. Amb. Dr. Remi Duyile",
     "wordmark": "REMI DUYILE",
     "tagline": "International Keynote Speaker • Certified Executive & Life Coach • Author • President/CEO of Image Consulting Group",
+    "portraitUrl": "https://framerusercontent.com/images/XkSTBEWN1rE4usFcbzMxnp6RfvA.png",
     "framerProjectId": "vgKextaJJMkHkKulEOGW",
     "designDirection": "https://www.tonyrobbins.com/",
-    "eventContentSource": "https://becoming-beyond.webflow.io/"
+    "eventContentSource": "https://becoming-beyond.webflow.io/",
+    "driveFolderId": "1eEdGmohGf3ZLTCx4S3zvf5DUHbII-q7B"
   },
   "ecosystem": {
     "consulting": "Image Consulting Group",
@@ -17,6 +19,21 @@
         "dates": "March 14–15, 2026",
         "venue": "Maritime Conference Center, Linthicum Heights, Maryland",
         "format": "Live & Virtual",
+        "speakers": [
+          { "name": "H.E. Amb. Dr. Remi Duyile", "role": "Convener", "image": "https://framerusercontent.com/images/XkSTBEWN1rE4usFcbzMxnp6RfvA.png" },
+          { "name": "Bishop Funke Felix-Adejumo", "role": "Keynote Speaker" },
+          { "name": "Autumn Joi Live", "role": "Moderator" },
+          { "name": "Dr. Judith Clark", "role": "Speaker" },
+          { "name": "Hon. Aisha N. Braveboy, ESQ.", "role": "Speaker" },
+          { "name": "Charlene Day", "role": "Speaker" },
+          { "name": "Wala Blegay", "role": "Speaker", "image": "https://framerusercontent.com/images/MX8VPEmIheQ5XdEVcvWS9J9g3w.jpeg" },
+          { "name": "Olori Omo Ghandi-Olaoye", "role": "Special Guest", "image": "https://framerusercontent.com/images/jdzHO3UN7d0tEZgKjYp5G9WRt0.jpg" },
+          { "name": "Peggy", "role": "Speaker", "image": "https://framerusercontent.com/images/TWjUJHurxxBpTtVoYTUifIvQHoU.png" },
+          { "name": "Towanda", "role": "Speaker", "image": "https://framerusercontent.com/images/NtKgcNz1hYIRA0KMfrGFfof14.png" },
+          { "name": "Tomi Ajiboye", "role": "Poet", "image": "https://framerusercontent.com/images/5oGkUgnwafGcDYp0YS5i7ze33E0.jpeg" },
+          { "name": "Ms. Darlene Brown", "role": "Speaker", "image": "https://framerusercontent.com/images/0ozuRmoLJjAWIKy1iMh0vR8d7c.jpg" },
+          { "name": "Lynda M. Dorman", "role": "Speaker", "image": "https://framerusercontent.com/images/gJhmuzSDMYpjc67IuEeseItAQbA.jpg" }
+        ],
         "tickets": [
           { "name": "Basic Pass", "price": "$59" },
           { "name": "Premium Pass", "price": "$89", "featured": true },
