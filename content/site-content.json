@@ -7,7 +7,14 @@
     "framerProjectId": "vgKextaJJMkHkKulEOGW",
     "designDirection": "https://www.tonyrobbins.com/",
     "eventContentSource": "https://becoming-beyond.webflow.io/",
-    "driveFolderId": "1eEdGmohGf3ZLTCx4S3zvf5DUHbII-q7B"
+    "driveFolderId": "1eEdGmohGf3ZLTCx4S3zvf5DUHbII-q7B",
+    "videoDriveFolderId": "1nZZUQz7M429DMmyroDq5fU_4ze_mUMpo",
+    "videos": {
+      "unTaiwanRecap": "https://framerusercontent.com/assets/CbYvFasmNp83v8abSClfSpTwk.mp4",
+      "firesideBishop": "https://framerusercontent.com/assets/3C5GWS1j3YmgrlBot44nAk6MfU.mp4",
+      "unPlazaDiplomacy": "https://framerusercontent.com/assets/oxdy0OkWYfmrGeirB6gnr0gueA.mp4",
+      "becomingBeyondStage": "https://cdn.prod.website-files.com/69d6cf467e81c29418a547f2%2F6a173516d3521b5903393527_bg%20video_mp4.mp4"
+    }
   },
   "ecosystem": {
     "consulting": "Image Consulting Group",
