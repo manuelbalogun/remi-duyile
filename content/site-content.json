@@ -15,6 +15,7 @@
     "flagshipEvents": [
       {
         "name": "Becoming & Beyond Live 2026",
+        "route": "/becoming-and-beyond",
         "type": "Flagship 2-Day Conference",
         "dates": "March 14–15, 2026",
         "venue": "Maritime Conference Center, Linthicum Heights, Maryland",
