@@ -21,9 +21,10 @@ export const tokens = {
     },
   },
   accents: {
-    brandBlue: "#2764FF",
-    cobaltVignette: "#022886",
-    mintAccent: "#3BEBA0",
+    brandPurple: "#7C3AED",
+    brandPurpleBright: "#8B3DFF",
+    deepPurpleVignette: "#4C1D95",
+    midnightPurple: "#2E1065",
   },
   typography: {
     displayFont: "Inter Display", // Swiss neo-grotesque stand-in for Suisse Intl
