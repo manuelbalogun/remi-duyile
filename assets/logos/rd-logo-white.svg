@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120" fill="none">
+  <defs>
+    <mask id="rd-cutout">
+      <rect width="180" height="120" fill="white"/>
+      <!-- Calligraphic 'R' knocked out of the left circle -->
+      <!-- Sweeping upper arch & loop of R -->
+      <path d="M 8 56 C 18 33, 56 26, 72 40 C 82 49, 74 63, 46 66 C 36 67, 29 66, 28 63" stroke="black" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <!-- Short vertical stem of R -->
+      <path d="M 27 52 L 27 72" stroke="black" stroke-width="5.2" stroke-linecap="round" fill="none"/>
+      <!-- Flowing diagonal leg of R -->
+      <path d="M 33 63 C 47 68, 59 79, 68 94" stroke="black" stroke-width="5.6" stroke-linecap="round" fill="none"/>
+    </mask>
+  </defs>
+
+  <!-- Solid left circle with knocked-out R -->
+  <circle cx="48" cy="60" r="44" fill="#FFFFFF" mask="url(#rd-cutout)"/>
+
+  <!-- Vertical inner stem of D -->
+  <path d="M 106 43 C 106 58, 106 72, 105 84" stroke="#FFFFFF" stroke-width="7.2" stroke-linecap="round" fill="none"/>
+
+  <!-- Sweeping outer bow of D flowing from top-right of circle and curling back underneath -->
+  <path d="M 74 23 C 118 14, 166 28, 168 60 C 170 86, 138 103, 118 98 C 113 96.5, 116 89, 126 84" stroke="#FFFFFF" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
