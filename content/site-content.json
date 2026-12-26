@@ -1,43 +1,53 @@
 {
   "brand": {
-    "name": "Becoming & Beyond",
-    "convener": "H.E. Amb. Dr. Remi Duyile",
-    "poweredBy": "Image Consulting Group",
+    "name": "H.E. Amb. Dr. Remi Duyile",
+    "wordmark": "REMI DUYILE",
+    "tagline": "International Keynote Speaker • Certified Executive & Life Coach • Author • President/CEO of Image Consulting Group",
     "framerProjectId": "vgKextaJJMkHkKulEOGW",
-    "sourceReference": "https://becoming-beyond.webflow.io/",
-    "designDirection": "https://www.tonyrobbins.com/"
+    "designDirection": "https://www.tonyrobbins.com/",
+    "eventContentSource": "https://becoming-beyond.webflow.io/"
   },
-  "event": {
-    "dates": "March 14–15, 2026",
-    "venue": "Maritime Conference Center, Linthicum Heights, Maryland",
-    "format": "Live & Virtual",
-    "masterclassDates": "April 21–22, 2026"
+  "ecosystem": {
+    "consulting": "Image Consulting Group",
+    "philanthropy": "Legacy Premier Foundation",
+    "flagshipEvents": [
+      {
+        "name": "Becoming & Beyond Live 2026",
+        "type": "Flagship 2-Day Conference",
+        "dates": "March 14–15, 2026",
+        "venue": "Maritime Conference Center, Linthicum Heights, Maryland",
+        "format": "Live & Virtual",
+        "tickets": [
+          { "name": "Basic Pass", "price": "$59" },
+          { "name": "Premium Pass", "price": "$89", "featured": true },
+          { "name": "Special Pass", "price": "$129" }
+        ]
+      },
+      {
+        "name": "Beyond Becoming Virtual Masterclass",
+        "type": "Virtual Intensive",
+        "dates": "April 21–22, 2026",
+        "format": "Virtual"
+      },
+      {
+        "name": "Boardroom & Legacy Retreats",
+        "type": "Executive & Corporate",
+        "dates": "2026 Cohort [Placeholder]",
+        "format": "In-Person / Corporate"
+      }
+    ]
   },
   "stats": [
-    { "value": "5,394+", "label": "Attendees empowered across live & virtual editions" },
-    { "value": "12", "label": "Countries represented in our global women’s community" },
+    { "value": "5,394+", "label": "Attendees empowered across live & virtual rooms" },
+    { "value": "12", "label": "Countries represented across Dr. Remi’s global community" },
     { "value": "55%", "label": "Director-level, executive, and founder leadership positions" }
   ],
-  "speakers": [
-    { "name": "H.E. Amb. Dr. Remi Duyile", "role": "Convener", "status": "confirmed" },
-    { "name": "Bishop Funke Felix-Adejumo", "role": "Keynote Speaker", "status": "confirmed" },
-    { "name": "Autumn Joi Live", "role": "Moderator", "status": "confirmed" },
-    { "name": "Dr. Judith Clark", "role": "Speaker", "status": "bio_placeholder" },
-    { "name": "Hon. Aisha N. Braveboy, ESQ.", "role": "Speaker", "status": "bio_placeholder" },
-    { "name": "Charlene Day", "role": "Speaker", "status": "bio_placeholder" },
-    { "name": "Peggy", "role": "Speaker", "status": "additional" },
-    { "name": "Tomi Ajiboye", "role": "Speaker", "status": "additional" },
-    { "name": "Ms. Darlene Brown", "role": "Speaker", "status": "additional" }
-  ],
-  "tickets": [
-    { "name": "Basic Pass", "price": "$59" },
-    { "name": "Premium Pass", "price": "$89", "featured": true },
-    { "name": "Special Pass", "price": "$129" }
-  ],
-  "sponsorshipTiers": [
-    { "name": "Title Partner", "price": "From $50,000" },
-    { "name": "Impact Partner", "price": "From $25,000" },
-    { "name": "Supporting Partner", "price": "From $10,000" },
-    { "name": "Ecosystem & In-kind Partners", "price": "Custom" }
+  "partners": [
+    "Access Bank",
+    "Flutterwave",
+    "Stanbic IBTC",
+    "She Leads Africa",
+    "Dove",
+    "MTN Foundation"
   ]
 }
